@@ -32,6 +32,7 @@ The newest detections. **Exploited** marks vulnerabilities with reported exploit
 | [**CVE-2026-143966**](threats/2026-cve-2026-143966-wp-nik-voice-ticketing-upload/) | WordPress Nik Voice Ticketing AI unauthenticated PHP upload | &middot; | `T1190` `T1505.003` `T1059.004` `T1059.003` |
 | [**CVE-2026-142709**](threats/2026-cve-2026-142709-trendnet-tew821dap-encrypt-pass-cmdi/) | TRENDnet TEW-821DAP configuration backup password command injection | &middot; | `T1190` `T1059.004` |
 | [**CVE-2026-142708**](threats/2026-cve-2026-142708-trendnet-tew821dap-icp-cmdi/) | TRENDnet TEW-821DAP captive portal upload command injection | &middot; | `T1190` `T1059.004` |
+| [**CVE-2026-142640**](threats/2026-cve-2026-142640-firebox-shortcode-takeover/) | FireBox for WordPress shortcode fallback_cb administrator takeover | &middot; | `T1190` `T1098` |
 | [**CVE-2026-142489<br>CVE-2026-142488**](threats/2026-cve-2026-142489-weborf-crlf-auth-bypass/) | Weborf CRLF injection auth bypass to WebDAV write | &middot; | `T1190` `T1053.003` |
 
 Showing the 5 newest of 13. **[Browse all detections in `threats/`](threats/)**
